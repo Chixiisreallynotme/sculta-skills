@@ -1,0 +1,161 @@
+{
+  "ok": true,
+  "elapsed_ms": 23.22,
+  "parts": {
+    "butee": {
+      "verts": 8,
+      "edges": 12,
+      "faces": 6,
+      "tris": 12,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 360,
+      "volume": 360,
+      "surface_area": 306,
+      "bbox_min": [
+        12,
+        -4.75,
+        2
+      ],
+      "bbox_max": [
+        20,
+        2.75,
+        8
+      ],
+      "size": [
+        8,
+        7.5,
+        6
+      ],
+      "tags": {
+        "back": 1,
+        "bottom": 1,
+        "front": 1,
+        "left": 1,
+        "right": 1,
+        "top": 1
+      }
+    },
+    "curseur": {
+      "verts": 8,
+      "edges": 12,
+      "faces": 6,
+      "tris": 12,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 1950,
+      "volume": 1950,
+      "surface_area": 1210,
+      "bbox_min": [
+        -18,
+        -7.4,
+        4
+      ],
+      "bbox_max": [
+        12,
+        5.6,
+        9
+      ],
+      "size": [
+        30,
+        13,
+        5
+      ],
+      "tags": {
+        "back": 1,
+        "bottom": 1,
+        "front": 1,
+        "left": 1,
+        "right": 1,
+        "top": 1
+      }
+    },
+    "rail": {
+      "verts": 24,
+      "edges": 66,
+      "faces": 44,
+      "tris": 44,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 12816,
+      "volume": 12816,
+      "surface_area": 6020,
+      "bbox_min": [
+        -30,
+        -15,
+        0
+      ],
+      "bbox_max": [
+        30,
+        15,
+        10
+      ],
+      "size": [
+        60,
+        30,
+        10
+      ],
+      "tags": {
+        "back": 6,
+        "bottom": 12,
+        "front": 6,
+        "left": 8,
+        "right": 8,
+        "top": 4
+      }
+    }
+  },
+  "diff": "+butee (vol=360.000); +curseur (vol=1950.000); +rail (vol=12816.000)",
+  "warnings": [],
+  "text": "OK [23.22ms] parts=3 unit=mm\n- butee: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=360.000 bbox=[12.00,-4.75,2.00]..[20.00,2.75,8.00] size=[8.00,7.50,6.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- curseur: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1950.000 bbox=[-18.00,-7.40,4.00]..[12.00,5.60,9.00] size=[30.00,13.00,5.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- rail: V=24 F=44 WT=ok NM=0 B=0 g=0 vol=12816.000 bbox=[-30.00,-15.00,0.00]..[30.00,15.00,10.00] size=[60.00,30.00,10.00]\n  tags: back(6) bottom(12) front(6) left(8) right(8) top(4)\ndiff: +butee (vol=360.000); +curseur (vol=1950.000); +rail (vol=12816.000)",
+  "lint": {
+    "clean": true,
+    "contacts": [
+      {
+        "a": "butee",
+        "b": "curseur",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "butee",
+        "b": "rail",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "curseur",
+        "b": "rail",
+        "kind": "FlushContact",
+        "min_distance": 0
+      }
+    ],
+    "critique": null,
+    "findings": [],
+    "text": "OK lint: 0 findings\ncontacts: butee<->curseur=CONTACT, butee<->rail=CONTACT, curseur<->rail=CONTACT"
+  }
+}

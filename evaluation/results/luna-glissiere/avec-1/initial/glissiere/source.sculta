@@ -1,0 +1,4 @@
+units("mm")
+rail = box(60,30,10,z0=0) | cut(box(62,14,8,at=(0,-1,0),z0=4)) | cut(box(9,8,3,at=(16,-1,0),z0=2)) | mat("rail",color=(0.16,0.28,0.42),roughness=0.65)
+curseur = box(30,13,5,at=(-3,-0.9,0),z0=4) | mat("curseur",color=(0.82,0.48,0.12),roughness=0.45)
+butee = box(8,7.5,6,at=(16,-1,0),z0=2) | mat("butee",color=(0.18,0.62,0.38),roughness=0.5)

@@ -1,0 +1,7 @@
+units("mm")
+socle = box(36, 30, 10, z0=0)
+  | cut(cyl(6, 7, z0=3))
+  | mat("blue", color=(0.18, 0.38, 0.72), metallic=0.25, roughness=0.4)
+pion = cyl(5.5, 6, z0=4)
+  | add(cyl(9, 5, z0=10))
+  | mat("gold", color=(0.86, 0.62, 0.16), metallic=0.75, roughness=0.28)

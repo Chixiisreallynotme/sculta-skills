@@ -1,0 +1,10 @@
+{
+  "name": "sculta-skills",
+  "version": "0.1.0",
+  "description": "Workflows Sculta pour les pièces cotées, les silhouettes et les assemblages GLB.",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Sculta Skills",
+    "shortDescription": "Modéliser et vérifier des objets 3D avec Sculta."
+  }
+}

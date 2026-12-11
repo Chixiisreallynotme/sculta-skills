@@ -1,0 +1,4 @@
+units("mm")
+embase = add(box(32,36,10,at=(-16,0,5)),box(32,36,14,at=(16,0,7))) | cut(cyl(5,8,at=(-15,-4,6))) | cut(cyl(6.75,8.5,at=(16,5,9.75))) | mat("embase",color=(0.18,0.28,0.38),roughness=0.55)
+pion_gauche = add(cyl(4.5,6.8,at=(-15,-4,6.6)),cyl(8,5,at=(-15,-4,12.5))) | mat("pion_gauche",color=(0.85,0.42,0.12),roughness=0.4)
+pion_droit = add(cyl(6,7.5,at=(16,5,10.25)),cyl(10,4,at=(16,5,16))) | mat("pion_droit",color=(0.22,0.65,0.38),roughness=0.4)

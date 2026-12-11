@@ -1,0 +1,252 @@
+{
+  "id": "glissiere",
+  "version": "sculta 0.4.6",
+  "pass": true,
+  "export": {
+    "id": "glissiere",
+    "pass": true,
+    "checks": [
+      {
+        "name": "GLB Khronos",
+        "pass": true,
+        "measured": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "messages": []
+        }
+      },
+      {
+        "name": "nœuds de maillage",
+        "pass": true,
+        "measured": [
+          "butee",
+          "curseur",
+          "rail"
+        ]
+      },
+      {
+        "name": "topologie butee",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 359.999984242021
+        }
+      },
+      {
+        "name": "topologie curseur",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 1949.9997016042566
+        }
+      },
+      {
+        "name": "topologie rail",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 12815.999083437058
+        }
+      },
+      {
+        "name": "rail · enveloppe, faces et volume",
+        "pass": true,
+        "measured": {
+          "min": [
+            -29.999999329447746,
+            -14.999999664723873,
+            0
+          ],
+          "max": [
+            29.999999329447746,
+            14.999999664723873,
+            9.999999776482582
+          ],
+          "volume": 12815.999083437058
+        }
+      },
+      {
+        "name": "rail · rainure débouchante",
+        "pass": true,
+        "measured": []
+      },
+      {
+        "name": "rail · logement à fond plein",
+        "pass": true,
+        "measured": [
+          -29.999999329447746,
+          29.999999329447746
+        ]
+      },
+      {
+        "name": "curseur · enveloppe, faces et volume",
+        "pass": true,
+        "measured": {
+          "min": [
+            -17.999999225139618,
+            -7.400000002235174,
+            4.000000189989805
+          ],
+          "max": [
+            12.000000104308128,
+            5.59999980032444,
+            8.999999612569809
+          ],
+          "volume": 1949.9997016042566
+        }
+      },
+      {
+        "name": "butee · enveloppe, faces et volume",
+        "pass": true,
+        "measured": {
+          "min": [
+            12.000000104308128,
+            -4.749999847263098,
+            2.0000000949949026
+          ],
+          "max": [
+            19.999999552965164,
+            2.749999985098839,
+            8.00000037997961
+          ],
+          "volume": 359.999984242021
+        }
+      },
+      {
+        "name": "curseur · jeux latéraux",
+        "pass": true,
+        "measured": [
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ],
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ],
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ],
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ],
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ],
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ],
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ],
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ],
+          [
+            0.6000003777444363,
+            0.4000002518296242
+          ]
+        ]
+      },
+      {
+        "name": "butée · jeux du logement",
+        "pass": true,
+        "measured": [
+          [
+            0.5000000819563866,
+            0.5000010132789612,
+            0.2500000409781933,
+            0.2500000409781933
+          ],
+          [
+            0.5000000819563866,
+            0.5000010132789612,
+            0.2500000409781933,
+            0.2500000409781933
+          ],
+          [
+            0.5000000819563866,
+            0.5000010132789612,
+            0.2500000409781933,
+            0.2500000409781933
+          ]
+        ]
+      },
+      {
+        "name": "appui rail–curseur",
+        "pass": true,
+        "measured": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "appui rail–butée",
+        "pass": true,
+        "measured": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "appui curseur–butée",
+        "pass": true,
+        "measured": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "trois couleurs distinctes et opaques",
+        "pass": true,
+        "measured": [
+          0.8182743718404512,
+          0.4820350828161481,
+          0.9061301175453735
+        ]
+      }
+    ]
+  },
+  "views": [
+    "quad",
+    "front",
+    "top",
+    "iso"
+  ]
+}

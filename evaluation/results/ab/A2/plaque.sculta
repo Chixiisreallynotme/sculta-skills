@@ -1,0 +1,3 @@
+units("mm")
+_plaque = box(60, 36, 6, z0=0)
+_plaque | cut(cyl(4, 8), at=[(-20, 0, 3), (20, 0, 3)])

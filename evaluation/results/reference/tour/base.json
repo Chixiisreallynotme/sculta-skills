@@ -1,0 +1,47 @@
+{
+  "ok": true,
+  "elapsed_ms": 23.5,
+  "parts": {
+    "tour": {
+      "verts": 514,
+      "edges": 1088,
+      "faces": 576,
+      "tris": 1024,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 22829.890946520307,
+      "volume": 22829.890946520307,
+      "surface_area": 5590.351780822754,
+      "bbox_min": [
+        -17,
+        -17,
+        0
+      ],
+      "bbox_max": [
+        17,
+        17,
+        48
+      ],
+      "size": [
+        34,
+        34,
+        48
+      ],
+      "tags": {
+        "cap": 128,
+        "profile": 448
+      }
+    }
+  },
+  "diff": "+tour (vol=22829.891)",
+  "warnings": [],
+  "text": "OK [23.50ms] parts=1 unit=mm\n- tour: V=514 F=576 WT=ok NM=0 B=0 g=0 vol=22829.891 bbox=[-17.00,-17.00,0.00]..[17.00,17.00,48.00] size=[34.00,34.00,48.00]\n  tags: cap(128) profile(448)\ndiff: +tour (vol=22829.891)"
+}

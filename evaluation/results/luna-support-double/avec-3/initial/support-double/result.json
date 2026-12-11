@@ -1,0 +1,9 @@
+{
+  "id": "support-double",
+  "version": "sculta 0.4.6",
+  "pass": false,
+  "blocker": {
+    "step": "évaluation Sculta et export",
+    "message": "Sculta (1) {\"ok\":false,\"error\":\"line 11: unknown identifier 'pass'\"}\n"
+  }
+}

@@ -1,0 +1,12 @@
+units("mm")
+_base = cyl(17, 6.02, z0=0)
+_stem = cone(11, 9, 28.04, z0=5.98)
+_neck = cone(9, 14, 6.04, z0=33.98)
+_crown = cyl(14, 8.02, z0=39.98)
+tour = _base
+  | add(_stem)
+  | add(_neck)
+  | add(_crown)
+  | cut(box(6, 40, 6, z0=42))
+  | cut(box(40, 6, 6, z0=42))
+  | mat("ivory", color=(0.86, 0.82, 0.68), metallic=0.15, roughness=0.48)

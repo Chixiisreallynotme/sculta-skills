@@ -1,0 +1,51 @@
+{
+  "ok": true,
+  "elapsed_ms": 13.24,
+  "parts": {
+    "plaque": {
+      "verts": 8,
+      "edges": 12,
+      "faces": 6,
+      "tris": 12,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 12960,
+      "volume": 12960,
+      "surface_area": 5472,
+      "bbox_min": [
+        -30,
+        -18,
+        0
+      ],
+      "bbox_max": [
+        30,
+        18,
+        6
+      ],
+      "size": [
+        60,
+        36,
+        6
+      ],
+      "tags": {
+        "back": 1,
+        "bottom": 1,
+        "front": 1,
+        "left": 1,
+        "right": 1,
+        "top": 1
+      }
+    }
+  },
+  "diff": "+plaque (vol=12960.000)",
+  "warnings": [],
+  "text": "OK [13.24ms] parts=1 unit=mm\n- plaque: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=12960.000 bbox=[-30.00,-18.00,0.00]..[30.00,18.00,6.00] size=[60.00,36.00,6.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\ndiff: +plaque (vol=12960.000)"
+}

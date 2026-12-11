@@ -1,0 +1,8 @@
+units("cm")
+socle = box(64,54,12,z0=0) | bevel(vertical,4) | mat("nuit",color=(0.07,0.10,0.15),roughness=0.56)
+coque = extrude2d([(-18,12),(18,12),(18,39),(21,54),(27,70),(28,99),(24,110),(-24,110),(-28,99),(-27,70),(-21,54),(-18,39)],z0=-15,z1=15) | rot(90,0,0)
+coque = coque | mat("petrole",color=(0.055,0.20,0.24),roughness=0.48)
+ecran = extrude2d([(-16,72),(16,72),(19,75),(19,95),(16,98),(-16,98),(-19,95),(-19,75)],z0=15,z1=17) | rot(90,0,0)
+ecran = ecran | mat("cyan",color=(0.16,0.84,0.90),roughness=0.39,emissive=(0.03,0.22,0.25))
+voyant = extrude2d([(-7,61),(7,61),(8,62),(8,64),(7,65),(-7,65),(-8,64),(-8,62)],z0=15,z1=17) | rot(90,0,0)
+voyant = voyant | mat("ambre",color=(0.90,0.48,0.10),roughness=0.42,emissive=(0.22,0.07,0.01))

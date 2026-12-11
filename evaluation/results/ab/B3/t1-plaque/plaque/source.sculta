@@ -1,0 +1,4 @@
+units("mm")
+plaque = box(60, 36, 6, z0=0)
+plaque = plaque | cut(cyl(4, 8, segs=64, at=(-20, 0, 0), z0=-1))
+plaque = plaque | cut(cyl(4, 8, segs=64, at=(20, 0, 0), z0=-1))

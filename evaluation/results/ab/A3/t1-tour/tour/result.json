@@ -1,0 +1,90 @@
+{
+  "id": "tour",
+  "version": "sculta 0.4.6",
+  "pass": false,
+  "scultaBlocker": "Invariants Sculta hors critères",
+  "export": {
+    "id": "tour",
+    "pass": false,
+    "checks": [
+      {
+        "name": "GLB Khronos",
+        "pass": true,
+        "measured": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "messages": []
+        }
+      },
+      {
+        "name": "nœuds de maillage",
+        "pass": true,
+        "measured": [
+          "tower"
+        ]
+      },
+      {
+        "name": "topologie tower",
+        "pass": false,
+        "blocker": "{\"components\":2,\"invalidEdges\":0,\"degenerate\":0,\"genus\":0,\"volume\":17297.8223097751}"
+      },
+      {
+        "name": "sol et hauteur",
+        "pass": true,
+        "measured": [
+          0,
+          48.00000041723251
+        ]
+      },
+      {
+        "name": "profil du socle, du fût et de la couronne",
+        "pass": false,
+        "blocker": "Contour attendu Ø34, centre 0,0, mesuré {\"diameter\":[21.999714173927067,21.999714173927067],\"center\":[0,0],\"radiusError\":6.053110172563301}"
+      },
+      {
+        "name": "quatre merlons et largeur des fentes",
+        "pass": true,
+        "measured": [
+          {
+            "z": 43,
+            "quadrants": [
+              "-1,1",
+              "-1,-1",
+              "1,1",
+              "1,-1"
+            ]
+          },
+          {
+            "z": 45,
+            "quadrants": [
+              "-1,1",
+              "-1,-1",
+              "1,1",
+              "1,-1"
+            ]
+          },
+          {
+            "z": 47,
+            "quadrants": [
+              "-1,1",
+              "-1,-1",
+              "1,1",
+              "1,-1"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "profondeur des fentes et dessus des merlons",
+        "pass": false,
+        "blocker": "Rayon XY 0,0 → [0,34.00000184774399,39.99999910593033,41.999999433755875], attendu [0,42]"
+      }
+    ]
+  },
+  "views": [
+    "quad",
+    "front",
+    "top",
+    "iso"
+  ]
+}

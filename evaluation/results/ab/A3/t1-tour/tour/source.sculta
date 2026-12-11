@@ -1,0 +1,10 @@
+units("mm")
+_base = cyl(17, 6, z0=0)
+_stem = cone(11, 9, 28, z0=6)
+_crown = cyl(14, 8, z0=40)
+tower = _base
+  | add(_stem)
+  | add(_crown)
+  | cut(box(6, 40, 6, z0=42))
+  | cut(box(40, 6, 6, z0=42))
+  | mat("ivory", color=(0.86, 0.82, 0.68), metallic=0.15, roughness=0.48)

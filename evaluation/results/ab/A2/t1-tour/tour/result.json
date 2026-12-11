@@ -1,0 +1,95 @@
+{
+  "id": "tour",
+  "version": "sculta 0.4.6",
+  "pass": false,
+  "export": {
+    "id": "tour",
+    "pass": false,
+    "checks": [
+      {
+        "name": "GLB Khronos",
+        "pass": true,
+        "measured": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "messages": []
+        }
+      },
+      {
+        "name": "nœuds de maillage",
+        "pass": true,
+        "measured": [
+          "result"
+        ]
+      },
+      {
+        "name": "topologie result",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 20854.389485471725
+        }
+      },
+      {
+        "name": "sol et hauteur",
+        "pass": true,
+        "measured": [
+          7.105427695090692e-15,
+          48.00000041723251
+        ]
+      },
+      {
+        "name": "profil du socle, du fût et de la couronne",
+        "pass": false,
+        "blocker": "Z=41, 4 contours au lieu de 1"
+      },
+      {
+        "name": "quatre merlons et largeur des fentes",
+        "pass": true,
+        "measured": [
+          {
+            "z": 43,
+            "quadrants": [
+              "-1,-1",
+              "-1,1",
+              "1,-1",
+              "1,1"
+            ]
+          },
+          {
+            "z": 45,
+            "quadrants": [
+              "-1,-1",
+              "-1,1",
+              "1,-1",
+              "1,1"
+            ]
+          },
+          {
+            "z": 47,
+            "quadrants": [
+              "-1,-1",
+              "-1,1",
+              "1,-1",
+              "1,1"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "profondeur des fentes et dessus des merlons",
+        "pass": false,
+        "blocker": "Rayon XY 0,0 → [7.105427695090692e-15,41.00000113248825], attendu [0,42]"
+      }
+    ]
+  },
+  "views": [
+    "quad",
+    "front",
+    "top",
+    "iso"
+  ]
+}

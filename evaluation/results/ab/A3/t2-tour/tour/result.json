@@ -1,0 +1,124 @@
+{
+  "id": "tour",
+  "version": "sculta 0.4.6",
+  "pass": false,
+  "export": {
+    "id": "tour",
+    "pass": false,
+    "checks": [
+      {
+        "name": "GLB Khronos",
+        "pass": true,
+        "measured": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "messages": []
+        }
+      },
+      {
+        "name": "nœuds de maillage",
+        "pass": true,
+        "measured": [
+          "tour"
+        ]
+      },
+      {
+        "name": "topologie tour",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 19823.648981758626
+        }
+      },
+      {
+        "name": "sol et hauteur",
+        "pass": true,
+        "measured": [
+          0,
+          48.00000041723251
+        ]
+      },
+      {
+        "name": "profil du socle, du fût et de la couronne",
+        "pass": false,
+        "blocker": "Contour attendu Ø22, centre 0,0, mesuré {\"diameter\":[21.4265342476763,21.4265342476763],\"center\":[0,0],\"radiusError\":0.33758082929643507}"
+      },
+      {
+        "name": "quatre merlons et largeur des fentes",
+        "pass": true,
+        "measured": [
+          {
+            "z": 43,
+            "quadrants": [
+              "-1,1",
+              "-1,-1",
+              "1,-1",
+              "1,1"
+            ]
+          },
+          {
+            "z": 45,
+            "quadrants": [
+              "-1,1",
+              "-1,-1",
+              "1,-1",
+              "1,1"
+            ]
+          },
+          {
+            "z": 47,
+            "quadrants": [
+              "-1,1",
+              "-1,-1",
+              "1,-1",
+              "1,1"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "profondeur des fentes et dessus des merlons",
+        "pass": true,
+        "measured": {
+          "slots": [
+            [
+              0,
+              41.999999433755875
+            ],
+            [
+              0,
+              41.999999433755875
+            ],
+            [
+              0,
+              41.999999433755875
+            ],
+            [
+              0,
+              41.999999433755875
+            ],
+            [
+              0,
+              41.999999433755875
+            ]
+          ],
+          "tops": [
+            48.00000041723251,
+            48.00000041723251,
+            48.00000041723251,
+            48.00000041723251
+          ]
+        }
+      }
+    ]
+  },
+  "views": [
+    "quad",
+    "front",
+    "top",
+    "iso"
+  ]
+}

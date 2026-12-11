@@ -1,0 +1,150 @@
+{
+  "ok": true,
+  "elapsed_ms": 109.36,
+  "parts": {
+    "embase": {
+      "verts": 142,
+      "edges": 420,
+      "faces": 280,
+      "tris": 280,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 25814.833789175453,
+      "volume": 25814.833789175453,
+      "surface_area": 7762.842818533827,
+      "bbox_min": [
+        -32,
+        -18,
+        0
+      ],
+      "bbox_max": [
+        32,
+        18,
+        14
+      ],
+      "size": [
+        64,
+        36,
+        14
+      ],
+      "tags": {
+        "back": 5,
+        "bottom": 64,
+        "front": 5,
+        "left": 4,
+        "right": 2,
+        "side": 128,
+        "top": 72
+      }
+    },
+    "pion_droit": {
+      "verts": 128,
+      "edges": 378,
+      "faces": 252,
+      "tris": 252,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 2091.368252012892,
+      "volume": 2091.368252012892,
+      "surface_area": 1157.5022738444202,
+      "bbox_min": [
+        6,
+        -5,
+        6.499999999999999
+      ],
+      "bbox_max": [
+        26,
+        15,
+        18
+      ],
+      "size": [
+        20,
+        20,
+        11.5
+      ],
+      "tags": {
+        "bottom": 94,
+        "side": 128,
+        "top": 30
+      }
+    },
+    "pion_gauche": {
+      "verts": 128,
+      "edges": 378,
+      "faces": 252,
+      "tris": 252,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 1428.6854461885114,
+      "volume": 1428.6854461885114,
+      "surface_area": 842.425626354117,
+      "bbox_min": [
+        -23,
+        -12,
+        3.1999999999999993
+      ],
+      "bbox_max": [
+        -7,
+        4,
+        15
+      ],
+      "size": [
+        16,
+        16,
+        11.8
+      ],
+      "tags": {
+        "bottom": 94,
+        "side": 128,
+        "top": 30
+      }
+    }
+  },
+  "diff": "+embase (vol=25814.834); +pion_droit (vol=2091.368); +pion_gauche (vol=1428.685)",
+  "warnings": [],
+  "text": "OK [109.36ms] parts=3 unit=mm\n- embase: V=142 F=280 WT=ok NM=0 B=0 g=0 vol=25814.834 bbox=[-32.00,-18.00,0.00]..[32.00,18.00,14.00] size=[64.00,36.00,14.00]\n  tags: back(5) bottom(64) front(5) left(4) right(2) side(128) top(72)\n- pion_droit: V=128 F=252 WT=ok NM=0 B=0 g=0 vol=2091.368 bbox=[6.00,-5.00,6.50]..[26.00,15.00,18.00] size=[20.00,20.00,11.50]\n  tags: bottom(94) side(128) top(30)\n- pion_gauche: V=128 F=252 WT=ok NM=0 B=0 g=0 vol=1428.685 bbox=[-23.00,-12.00,3.20]..[-7.00,4.00,15.00] size=[16.00,16.00,11.80]\n  tags: bottom(94) side(128) top(30)\ndiff: +embase (vol=25814.834); +pion_droit (vol=2091.368); +pion_gauche (vol=1428.685)",
+  "lint": {
+    "clean": true,
+    "contacts": [
+      {
+        "a": "embase",
+        "b": "pion_droit",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "embase",
+        "b": "pion_gauche",
+        "kind": "FlushContact",
+        "min_distance": 0
+      }
+    ],
+    "critique": null,
+    "findings": [],
+    "text": "OK lint: 0 findings\ncontacts: embase<->pion_droit=CONTACT, embase<->pion_gauche=CONTACT"
+  }
+}

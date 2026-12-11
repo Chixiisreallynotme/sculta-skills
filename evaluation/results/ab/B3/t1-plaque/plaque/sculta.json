@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "elapsed_ms": 73.14,
+  "parts": {
+    "plaque": {
+      "verts": 268,
+      "edges": 810,
+      "faces": 540,
+      "tris": 540,
+      "euler": -2,
+      "genus": 2,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 12357.782689815174,
+      "volume": 12357.782689815174,
+      "surface_area": 5572.7326876726875,
+      "bbox_min": [
+        -30,
+        -18,
+        0
+      ],
+      "bbox_max": [
+        30,
+        18,
+        6
+      ],
+      "size": [
+        60,
+        36,
+        6
+      ],
+      "tags": {
+        "back": 2,
+        "bottom": 137,
+        "front": 2,
+        "left": 4,
+        "right": 2,
+        "side": 256,
+        "top": 137
+      }
+    }
+  },
+  "diff": "+plaque (vol=12357.783)",
+  "warnings": [],
+  "text": "OK [73.14ms] parts=1 unit=mm\n- plaque: V=268 F=540 WT=ok NM=0 B=0 g=2 vol=12357.783 bbox=[-30.00,-18.00,0.00]..[30.00,18.00,6.00] size=[60.00,36.00,6.00]\n  tags: back(2) bottom(137) front(2) left(4) right(2) side(256) top(137)\ndiff: +plaque (vol=12357.783)",
+  "lint": {
+    "clean": true,
+    "contacts": [],
+    "critique": null,
+    "findings": [],
+    "text": "OK lint: 0 findings"
+  }
+}

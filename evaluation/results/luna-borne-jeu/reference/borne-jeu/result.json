@@ -1,0 +1,265 @@
+{
+  "id": "borne-jeu",
+  "version": "sculta 0.4.6",
+  "pass": true,
+  "export": {
+    "id": "borne-jeu",
+    "pass": true,
+    "checks": [
+      {
+        "name": "GLB Khronos",
+        "pass": true,
+        "measured": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "messages": []
+        }
+      },
+      {
+        "name": "nœuds de maillage",
+        "pass": true,
+        "measured": [
+          "coque",
+          "ecran",
+          "socle",
+          "voyant"
+        ]
+      },
+      {
+        "name": "topologie coque",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 134760011.53469113
+        }
+      },
+      {
+        "name": "topologie ecran",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 1939999.4951486783
+        }
+      },
+      {
+        "name": "topologie socle",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 41087999.819755524
+        }
+      },
+      {
+        "name": "topologie voyant",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 0,
+          "volume": 123999.85384943758
+        }
+      },
+      {
+        "name": "socle · empreinte, centrage et hauteur",
+        "pass": true,
+        "measured": {
+          "min": [
+            -31.999999284744263,
+            -27.000001072883606,
+            0
+          ],
+          "max": [
+            31.999999284744263,
+            27.000001072883606,
+            11.999999731779099
+          ]
+        }
+      },
+      {
+        "name": "coque · profil et hauteur",
+        "pass": true,
+        "measured": [
+          {
+            "z": 35,
+            "min": [
+              -18.000000715255737,
+              -15.000000596046448
+            ],
+            "max": [
+              18.000000715255737,
+              15.000000596046448
+            ],
+            "width": 36.000001430511475,
+            "center": [
+              0,
+              0
+            ]
+          },
+          {
+            "z": 90,
+            "min": [
+              -27.68965557766869,
+              -15.000000596046448
+            ],
+            "max": [
+              27.68965557766869,
+              15.000000596046448
+            ],
+            "width": 55.37931115533738,
+            "center": [
+              0,
+              0
+            ]
+          }
+        ]
+      },
+      {
+        "name": "ecran · taille et position en façade",
+        "pass": true,
+        "measured": {
+          "min": [
+            -18.99999976158142,
+            -17.000000178813934,
+            72.00000286102295
+          ],
+          "max": [
+            18.99999976158142,
+            -15.000000596046448,
+            98.00000190734863
+          ]
+        }
+      },
+      {
+        "name": "voyant · taille et position en façade",
+        "pass": true,
+        "measured": {
+          "min": [
+            -7.999999821186066,
+            -17.000000178813934,
+            61.000001430511475
+          ],
+          "max": [
+            7.999999821186066,
+            -15.000000596046448,
+            64.99999761581421
+          ]
+        }
+      },
+      {
+        "name": "marge autour de l’écran et séparation du voyant",
+        "pass": true,
+        "measured": {
+          "panelGap": 7.00000524520874,
+          "margins": [
+            [
+              8.137932245144487,
+              8.137932245144487
+            ],
+            [
+              8.51724220016765,
+              8.51724220016765
+            ],
+            [
+              8.896552155190811,
+              8.896552155190811
+            ]
+          ],
+          "cap": 12.000000476837158
+        }
+      },
+      {
+        "name": "appui coque–socle",
+        "pass": true,
+        "measured": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "appui ecran–coque",
+        "pass": true,
+        "measured": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "appui voyant–coque",
+        "pass": true,
+        "measured": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "name": "budget de triangles du GLB",
+        "pass": true,
+        "measured": 128
+      },
+      {
+        "name": "matériaux opaques et contraste fonctionnel",
+        "pass": true,
+        "measured": {
+          "colors": {
+            "coque": [
+              0.004400849342346191,
+              0.03310476243495941,
+              0.04696419835090637
+            ],
+            "ecran": [
+              0.021980948746204376,
+              0.6738595366477966,
+              0.7874123454093933
+            ],
+            "socle": [
+              0.005981058813631535,
+              0.010022825561463833,
+              0.01960664987564087
+            ],
+            "voyant": [
+              0.7874123454093933,
+              0.19599415361881256,
+              0.010022825561463833
+            ]
+          },
+          "contrast": 7.608283686603087
+        }
+      }
+    ]
+  },
+  "views": [
+    "quad",
+    "front",
+    "top",
+    "iso"
+  ]
+}

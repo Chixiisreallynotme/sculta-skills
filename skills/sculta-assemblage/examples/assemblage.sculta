@@ -1,0 +1,11 @@
+units("mm")
+socle = box(36,30,10,z0=0)
+pion = revolve([(5.5,4),(5.5,10),(9,10),(9,15)],segs=64)
+# detail
+socle = socle | cut(cyl(6,9,segs=64,z0=3))
+socle = socle | mat("ardoise",color=(0.12,0.24,0.36),roughness=0.7)
+pion = pion | mat("laiton",color=(0.76,0.49,0.14),metallic=0.5,roughness=0.4)
+features(socle)
+section(socle,7)
+section(pion,7)
+clearance(socle,pion)

@@ -1,0 +1,4 @@
+units("mm")
+transfert = box(48, 32, 5, z0=0)
+transfert = transfert | cut(cyl(3, 7, segs=64, at=(-13, -4, 2.5)))
+transfert = transfert | cut(cyl(3, 7, segs=64, at=(11, 5, 2.5)))

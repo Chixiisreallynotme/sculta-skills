@@ -1,0 +1,9 @@
+{
+  "id": "assemblage",
+  "version": "sculta 0.4.6",
+  "pass": false,
+  "blocker": {
+    "step": "évaluation Sculta et export",
+    "message": "Sculta (1) {\"ok\":false,\"error\":\"line 3: | cylinder(): unknown pipeline op 'cylinder'; accepted: add, union, cut, sub, diff, intersect, bevel, shell, extrude, inset, subsurf, subdiv, move, translate, rot, rotate, scale, align_z0, align, on, place_on, mat, material, color, mirror, pattern_linear, array, pattern_radial, radial, decimate, lod, smooth, flat, solidify, deform, unwrap, uv, remesh, bisect, group\"}\n"
+  }
+}

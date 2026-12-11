@@ -1,0 +1,4 @@
+units("mm")
+ep = 6
+r = 4
+plaque = box(60, 36, ep, z0=0)

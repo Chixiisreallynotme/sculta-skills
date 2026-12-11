@@ -1,0 +1,17 @@
+units("cm")
+mat("anthracite_froid", color=(0.045,0.075,0.10), metallic=0.35, roughness=0.42)
+mat("bleu_petrole", color=(0.025,0.16,0.20), metallic=0.28, roughness=0.38)
+mat("cyan_ecran", color=(0.12,0.82,0.92), metallic=0.05, roughness=0.24, emissive=(0.06,0.42,0.50))
+mat("ambre", color=(1.0,0.38,0.055), metallic=0.05, roughness=0.3, emissive=(0.45,0.12,0.015))
+
+socle = box(64,54,12, at=(0,0,6)) | bevel("top_rim", w=1.2, segs=1) | mat("anthracite_froid")
+coque = loft([
+  (12,[(-17,-15),(17,-15),(17,15),(-17,15)]),
+  (35,[(-18,-15),(18,-15),(18,15),(-18,15)]),
+  (66,[(-22,-15),(22,-15),(22,15),(-22,15)]),
+  (78,[(-27,-15),(27,-15),(27,15),(-27,15)]),
+  (90,[(-28,-15),(28,-15),(28,15),(-28,15)]),
+  (110,[(-28,-15),(28,-15),(28,15),(-28,15)])
+]) | bevel("all", w=0.8, segs=1) | mat("bleu_petrole")
+ecran = box(38,2,26, at=(0,-16,85)) | bevel("all", w=1.1, segs=1) | mat("cyan_ecran")
+voyant = box(16,2,4, at=(0,-16,63)) | bevel("all", w=0.7, segs=1) | mat("ambre")

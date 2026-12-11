@@ -1,0 +1,89 @@
+{
+  "ok": true,
+  "elapsed_ms": 20.34,
+  "parts": {
+    "pion": {
+      "verts": 258,
+      "edges": 576,
+      "faces": 320,
+      "tris": 512,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 1839.585689705192,
+      "volume": 1839.585689705192,
+      "surface_area": 998.0125159533851,
+      "bbox_min": [
+        -9,
+        -9,
+        4
+      ],
+      "bbox_max": [
+        9,
+        9,
+        15
+      ],
+      "size": [
+        18,
+        18,
+        11
+      ],
+      "tags": {
+        "cap": 128,
+        "profile": 192
+      }
+    },
+    "socle": {
+      "verts": 8,
+      "edges": 12,
+      "faces": 6,
+      "tris": 12,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 10800,
+      "volume": 10800,
+      "surface_area": 3480,
+      "bbox_min": [
+        -18,
+        -15,
+        0
+      ],
+      "bbox_max": [
+        18,
+        15,
+        10
+      ],
+      "size": [
+        36,
+        30,
+        10
+      ],
+      "tags": {
+        "back": 1,
+        "bottom": 1,
+        "front": 1,
+        "left": 1,
+        "right": 1,
+        "top": 1
+      }
+    }
+  },
+  "diff": "+pion (vol=1839.586); +socle (vol=10800.000)",
+  "warnings": [],
+  "text": "OK [20.34ms] parts=2 unit=mm\n- pion: V=258 F=320 WT=ok NM=0 B=0 g=0 vol=1839.586 bbox=[-9.00,-9.00,4.00]..[9.00,9.00,15.00] size=[18.00,18.00,11.00]\n  tags: cap(128) profile(192)\n- socle: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=10800.000 bbox=[-18.00,-15.00,0.00]..[18.00,15.00,10.00] size=[36.00,30.00,10.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\ndiff: +pion (vol=1839.586); +socle (vol=10800.000)"
+}

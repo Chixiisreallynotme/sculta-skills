@@ -1,0 +1,188 @@
+{
+  "id": "transfert",
+  "version": "sculta 0.4.6",
+  "pass": true,
+  "export": {
+    "id": "transfert",
+    "pass": true,
+    "checks": [
+      {
+        "name": "GLB Khronos",
+        "pass": true,
+        "measured": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "messages": []
+        }
+      },
+      {
+        "name": "nœuds de maillage",
+        "pass": true,
+        "measured": [
+          "plaque"
+        ]
+      },
+      {
+        "name": "topologie plaque",
+        "pass": true,
+        "measured": {
+          "components": 1,
+          "invalidEdges": 0,
+          "degenerate": 0,
+          "genus": 2,
+          "volume": 7399.070198911798
+        }
+      },
+      {
+        "name": "enveloppe",
+        "pass": true,
+        "measured": {
+          "min": [
+            -24.000000208616257,
+            -16.00000075995922,
+            0
+          ],
+          "max": [
+            24.000000208616257,
+            16.00000075995922,
+            4.999999888241291
+          ]
+        }
+      },
+      {
+        "name": "diamètres et centres à trois hauteurs",
+        "pass": true,
+        "measured": [
+          {
+            "z": 0.25,
+            "left": {
+              "diameter": [
+                6.000000983476639,
+                6.000000168569386
+              ],
+              "center": [
+                -13.000000268220901,
+                -4.000000131782144
+              ],
+              "radiusError": 0.01441002792706092
+            },
+            "right": {
+              "diameter": [
+                6.000000052154064,
+                6.000000284984708
+              ],
+              "center": [
+                11.000000406056643,
+                5.0000002374872565
+              ],
+              "radiusError": 0.014410366811414388
+            }
+          },
+          {
+            "z": 2.5,
+            "left": {
+              "diameter": [
+                6.000000983476639,
+                6.000000168569386
+              ],
+              "center": [
+                -13.000000268220901,
+                -4.000000131782144
+              ],
+              "radiusError": 0.014446236741620044
+            },
+            "right": {
+              "diameter": [
+                6.000000052154064,
+                6.000000284984708
+              ],
+              "center": [
+                11.000000406056643,
+                5.0000002374872565
+              ],
+              "radiusError": 0.014446573632929116
+            }
+          },
+          {
+            "z": 4.75,
+            "left": {
+              "diameter": [
+                6.000000983476639,
+                6.000000168569386
+              ],
+              "center": [
+                -13.000000268220901,
+                -4.000000131782144
+              ],
+              "radiusError": 0.01441004212303243
+            },
+            "right": {
+              "diameter": [
+                6.000000052154064,
+                6.000000284984708
+              ],
+              "center": [
+                11.000000406056643,
+                5.0000002374872565
+              ],
+              "radiusError": 0.014410377054808965
+            }
+          }
+        ]
+      },
+      {
+        "name": "débouchés",
+        "pass": true,
+        "measured": "130 rayons libres sur toute la hauteur"
+      },
+      {
+        "name": "épaisseur et volume",
+        "pass": true,
+        "measured": {
+          "witnesses": [
+            [
+              0,
+              4.999999888241291
+            ],
+            [
+              0,
+              4.999999888241291
+            ],
+            [
+              0,
+              4.999999888241291
+            ],
+            [
+              0,
+              4.999999888241291
+            ],
+            [
+              0,
+              4.999999888241291
+            ],
+            [
+              0,
+              4.999999888241291
+            ],
+            [
+              0,
+              4.999999888241291
+            ],
+            [
+              0,
+              4.999999888241291
+            ]
+          ],
+          "actual": 7399.070198911798,
+          "nominal": 7397.256661176919
+        }
+      }
+    ]
+  },
+  "views": [
+    "quad",
+    "front",
+    "top",
+    "iso"
+  ]
+}

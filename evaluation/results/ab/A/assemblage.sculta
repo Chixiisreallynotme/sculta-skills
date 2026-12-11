@@ -1,0 +1,9 @@
+units("mm")
+socle = box(36, 30, 10, z0=0)
+  | cut(cyl(6, 7, at=(0, 0, 6.5)))
+  | mat("blue", color=(0.18, 0.38, 0.72), roughness=0.4)
+_pion_tige = cyl(5.5, 6, z0=4)
+_pion_epaulement = cyl(9, 5, z0=10)
+pion = _pion_tige
+  | add(_pion_epaulement)
+  | mat("gold", color=(0.82, 0.58, 0.18), metallic=0.65, roughness=0.3)

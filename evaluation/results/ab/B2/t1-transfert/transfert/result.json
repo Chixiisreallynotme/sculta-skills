@@ -1,0 +1,70 @@
+{
+  "id": "transfert",
+  "version": "sculta 0.4.6",
+  "pass": false,
+  "scultaBlocker": "Invariants Sculta hors critères",
+  "export": {
+    "id": "transfert",
+    "pass": false,
+    "checks": [
+      {
+        "name": "GLB Khronos",
+        "pass": true,
+        "measured": {
+          "numErrors": 0,
+          "numWarnings": 0,
+          "messages": []
+        }
+      },
+      {
+        "name": "nœuds de maillage",
+        "pass": true,
+        "measured": [
+          "plaque"
+        ]
+      },
+      {
+        "name": "topologie plaque",
+        "pass": false,
+        "blocker": "{\"components\":1,\"invalidEdges\":0,\"degenerate\":0,\"genus\":0,\"volume\":7539.535229394023}"
+      },
+      {
+        "name": "enveloppe",
+        "pass": true,
+        "measured": {
+          "min": [
+            -24.000000208616257,
+            -16.00000075995922,
+            -1.1102229998097382e-15
+          ],
+          "max": [
+            24.000000208616257,
+            16.00000075995922,
+            4.999999888241291
+          ]
+        }
+      },
+      {
+        "name": "diamètres et centres à trois hauteurs",
+        "pass": false,
+        "blocker": "Z=2.5, 1 contours au lieu de 3"
+      },
+      {
+        "name": "débouchés",
+        "pass": false,
+        "blocker": "Rayon XY -13,-4 → [2.4999999441206455,4.999999888241291], attendu []"
+      },
+      {
+        "name": "épaisseur et volume",
+        "pass": false,
+        "blocker": "Volume 7539.535229394023 attendu 7397.256661176919 mm³"
+      }
+    ]
+  },
+  "views": [
+    "quad",
+    "front",
+    "top",
+    "iso"
+  ]
+}

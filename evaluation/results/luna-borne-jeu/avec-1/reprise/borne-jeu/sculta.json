@@ -1,0 +1,200 @@
+{
+  "ok": true,
+  "elapsed_ms": 40.71,
+  "parts": {
+    "coque": {
+      "verts": 120,
+      "edges": 216,
+      "faces": 98,
+      "tris": 236,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 125954.34218226385,
+      "volume": 125954.34218226385,
+      "surface_area": 16157.136706455989,
+      "bbox_min": [
+        -28,
+        -15,
+        12
+      ],
+      "bbox_max": [
+        28,
+        15,
+        110
+      ],
+      "size": [
+        56,
+        30,
+        98
+      ],
+      "tags": {
+        "bottom": 1,
+        "loft": 96,
+        "top": 1
+      }
+    },
+    "ecran": {
+      "verts": 8,
+      "edges": 12,
+      "faces": 6,
+      "tris": 12,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 1976,
+      "volume": 1976,
+      "surface_area": 2232,
+      "bbox_min": [
+        -19,
+        -17,
+        72
+      ],
+      "bbox_max": [
+        19,
+        -15,
+        98
+      ],
+      "size": [
+        38,
+        2,
+        26
+      ],
+      "tags": {
+        "back": 1,
+        "bottom": 1,
+        "front": 1,
+        "left": 1,
+        "right": 1,
+        "top": 1
+      }
+    },
+    "socle": {
+      "verts": 12,
+      "edges": 20,
+      "faces": 10,
+      "tris": 20,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 41304.383999999984,
+      "volume": 41304.383999999984,
+      "surface_area": 9575.71941074479,
+      "bbox_min": [
+        -32,
+        -27,
+        0
+      ],
+      "bbox_max": [
+        32,
+        27,
+        12
+      ],
+      "size": [
+        64,
+        54,
+        12
+      ],
+      "tags": {
+        "bevel": 4,
+        "bottom": 1,
+        "side": 4,
+        "top": 1
+      }
+    },
+    "voyant": {
+      "verts": 24,
+      "edges": 48,
+      "faces": 26,
+      "tris": 44,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 113.31200000000005,
+      "volume": 113.31200000000005,
+      "surface_area": 175.9858240772951,
+      "bbox_min": [
+        -8,
+        -17,
+        61
+      ],
+      "bbox_max": [
+        8,
+        -15,
+        65
+      ],
+      "size": [
+        16,
+        2,
+        4
+      ],
+      "tags": {
+        "back": 1,
+        "bevel": 12,
+        "bevel_corner": 8,
+        "bottom": 1,
+        "front": 1,
+        "left": 1,
+        "right": 1,
+        "top": 1
+      }
+    }
+  },
+  "diff": "+coque (vol=125954.342); +ecran (vol=1976.000); +socle (vol=41304.384); +voyant (vol=113.312)",
+  "warnings": [],
+  "text": "OK [40.71ms] parts=4 unit=cm\n- coque: V=120 F=98 WT=ok NM=0 B=0 g=0 vol=125954.342 bbox=[-28.00,-15.00,12.00]..[28.00,15.00,110.00] size=[56.00,30.00,98.00]\n  tags: bottom(1) loft(96) top(1)\n- ecran: V=8 F=6 WT=ok NM=0 B=0 g=0 vol=1976.000 bbox=[-19.00,-17.00,72.00]..[19.00,-15.00,98.00] size=[38.00,2.00,26.00]\n  tags: back(1) bottom(1) front(1) left(1) right(1) top(1)\n- socle: V=12 F=10 WT=ok NM=0 B=0 g=0 vol=41304.384 bbox=[-32.00,-27.00,0.00]..[32.00,27.00,12.00] size=[64.00,54.00,12.00]\n  tags: bevel(4) bottom(1) side(4) top(1)\n- voyant: V=24 F=26 WT=ok NM=0 B=0 g=0 vol=113.312 bbox=[-8.00,-17.00,61.00]..[8.00,-15.00,65.00] size=[16.00,2.00,4.00]\n  tags: back(1) bevel(12) bevel_corner(8) bottom(1) front(1) left(1) right(1) top(1)\ndiff: +coque (vol=125954.342); +ecran (vol=1976.000); +socle (vol=41304.384); +voyant (vol=113.312)",
+  "lint": {
+    "clean": true,
+    "contacts": [
+      {
+        "a": "coque",
+        "b": "ecran",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "coque",
+        "b": "socle",
+        "kind": "FlushContact",
+        "min_distance": 0
+      },
+      {
+        "a": "coque",
+        "b": "voyant",
+        "kind": "FlushContact",
+        "min_distance": 0
+      }
+    ],
+    "critique": null,
+    "findings": [],
+    "text": "OK lint: 0 findings\ncontacts: coque<->ecran=CONTACT, coque<->socle=CONTACT, coque<->voyant=CONTACT"
+  }
+}

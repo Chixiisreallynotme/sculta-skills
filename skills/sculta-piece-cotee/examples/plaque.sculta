@@ -1,0 +1,11 @@
+units("mm")
+ep = 6
+r = 4
+plaque = box(60, 36, ep, z0=0)
+# detail
+plaque = plaque | cut(cyl(r, ep + 2, segs=64, at=(-20,0,0), z0=-1))
+plaque = plaque | cut(cyl(r, ep + 2, segs=64, at=(20,0,0), z0=-1))
+features(plaque)
+section(plaque, 0.25)
+section(plaque, 3)
+section(plaque, 5.75)

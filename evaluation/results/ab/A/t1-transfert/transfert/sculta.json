@@ -1,0 +1,59 @@
+{
+  "ok": true,
+  "elapsed_ms": 51.32,
+  "parts": {
+    "transfert": {
+      "verts": 137,
+      "edges": 417,
+      "faces": 278,
+      "tris": 278,
+      "euler": -2,
+      "genus": 2,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 7399.069936296769,
+      "volume": 7399.069936296769,
+      "surface_area": 3947.8208839514587,
+      "bbox_min": [
+        -24,
+        -16,
+        0
+      ],
+      "bbox_max": [
+        24,
+        16,
+        5
+      ],
+      "size": [
+        48,
+        32,
+        5
+      ],
+      "tags": {
+        "back": 2,
+        "bottom": 70,
+        "front": 3,
+        "left": 2,
+        "right": 2,
+        "side": 128,
+        "top": 71
+      }
+    }
+  },
+  "diff": "+transfert (vol=7399.070)",
+  "warnings": [],
+  "text": "OK [51.32ms] parts=1 unit=mm\n- transfert: V=137 F=278 WT=ok NM=0 B=0 g=2 vol=7399.070 bbox=[-24.00,-16.00,0.00]..[24.00,16.00,5.00] size=[48.00,32.00,5.00]\n  tags: back(2) bottom(70) front(3) left(2) right(2) side(128) top(71)\ndiff: +transfert (vol=7399.070)",
+  "lint": {
+    "clean": true,
+    "contacts": [],
+    "critique": null,
+    "findings": [],
+    "text": "OK lint: 0 findings"
+  }
+}

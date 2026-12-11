@@ -1,0 +1,127 @@
+{
+  "ok": true,
+  "elapsed_ms": 78.86,
+  "parts": {
+    "embase": {
+      "verts": 12,
+      "edges": 30,
+      "faces": 20,
+      "tris": 20,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 27648,
+      "volume": 27648,
+      "surface_area": 7152,
+      "bbox_min": [
+        -32,
+        -18,
+        -8.881784197001252e-16
+      ],
+      "bbox_max": [
+        32,
+        18,
+        14
+      ],
+      "size": [
+        64,
+        36,
+        14
+      ],
+      "tags": {
+        "back": 4,
+        "bottom": 4,
+        "front": 4,
+        "left": 2,
+        "right": 4,
+        "top": 2
+      }
+    },
+    "pion_droit": {
+      "verts": 258,
+      "edges": 576,
+      "faces": 320,
+      "tris": 512,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 2101.487488665783,
+      "volume": 2101.487488665783,
+      "surface_area": 1161.165994791496,
+      "bbox_min": [
+        6,
+        -5,
+        6.5
+      ],
+      "bbox_max": [
+        26,
+        15,
+        18
+      ],
+      "size": [
+        20,
+        20,
+        11.5
+      ],
+      "tags": {
+        "cap": 128,
+        "profile": 192
+      }
+    },
+    "pion_gauche": {
+      "verts": 258,
+      "edges": 576,
+      "faces": 320,
+      "tris": 512,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 1435.5982441228714,
+      "volume": 1435.5982441228714,
+      "surface_area": 844.8929661518888,
+      "bbox_min": [
+        -23,
+        -12,
+        3.2
+      ],
+      "bbox_max": [
+        -7,
+        4,
+        15
+      ],
+      "size": [
+        16,
+        16,
+        11.8
+      ],
+      "tags": {
+        "cap": 128,
+        "profile": 192
+      }
+    }
+  },
+  "diff": "+embase (vol=27648.000); +pion_droit (vol=2101.487); +pion_gauche (vol=1435.598)",
+  "warnings": [],
+  "text": "OK [78.86ms] parts=3 unit=mm\n- embase: V=12 F=20 WT=ok NM=0 B=0 g=0 vol=27648.000 bbox=[-32.00,-18.00,-0.00]..[32.00,18.00,14.00] size=[64.00,36.00,14.00]\n  tags: back(4) bottom(4) front(4) left(2) right(4) top(2)\n- pion_droit: V=258 F=320 WT=ok NM=0 B=0 g=0 vol=2101.487 bbox=[6.00,-5.00,6.50]..[26.00,15.00,18.00] size=[20.00,20.00,11.50]\n  tags: cap(128) profile(192)\n- pion_gauche: V=258 F=320 WT=ok NM=0 B=0 g=0 vol=1435.598 bbox=[-23.00,-12.00,3.20]..[-7.00,4.00,15.00] size=[16.00,16.00,11.80]\n  tags: cap(128) profile(192)\ndiff: +embase (vol=27648.000); +pion_droit (vol=2101.487); +pion_gauche (vol=1435.598)\nquery: features(embase): size=[64.000,36.000,14.000] center=[0.000,0.000,7.000] sym=Y wall_min=10.000 wall_p01=10.000 wall_med=36.000 unit=mm\n  planes(8) (top 6 of 8):\n    -z @ z=0.000 area=2304.000 center=[0.000,0.000,0.000] span=[64.000,36.000,0.000]\n    +z @ z=10.000 area=1152.000 center=[-16.000,0.000,10.000] span=[32.000,36.000,0.000]\n    +z @ z=14.000 area=1152.000 center=[16.000,0.000,14.000] span=[32.000,36.000,0.000]\n    +y @ y=18.000 area=768.000 center=[2.667,18.000,6.167] span=[64.000,0.000,14.000]\n    -y @ y=-18.000 area=768.000 center=[2.667,-18.000,6.167] span=[64.000,0.000,14.000]\n    +x @ x=32.000 area=504.000 center=[32.000,0.000,7.000] span=[0.000,36.000,14.000]\nquery: section(embase, z=12.000): loops=1 area=1152.0000 perim=136.0000 xy=[-0.000,-18.000]..[32.000,18.000] size=[32.000,36.000]"
+}

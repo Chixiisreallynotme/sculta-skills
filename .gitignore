@@ -1,0 +1,11 @@
+.upstream/
+.npm-cache/
+node_modules/
+evaluation/runs/
+/.agents/skills/
+/.claude-flow/
+/.swarm/
+/ruvector.db*
+/.publication/
+/.env
+/.env.*

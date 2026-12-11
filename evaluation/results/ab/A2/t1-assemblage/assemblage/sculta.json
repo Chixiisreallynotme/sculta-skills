@@ -1,0 +1,105 @@
+{
+  "ok": true,
+  "elapsed_ms": 59.17,
+  "parts": {
+    "pion": {
+      "verts": 128,
+      "edges": 378,
+      "faces": 252,
+      "tris": 252,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 1830.7275817993461,
+      "volume": 1830.7275817993461,
+      "surface_area": 994.9756791909704,
+      "bbox_min": [
+        -9,
+        -9,
+        4.000000000000001
+      ],
+      "bbox_max": [
+        9,
+        9,
+        15
+      ],
+      "size": [
+        18,
+        18,
+        11
+      ],
+      "tags": {
+        "bottom": 94,
+        "side": 128,
+        "top": 30
+      }
+    },
+    "socle": {
+      "verts": 72,
+      "edges": 210,
+      "faces": 140,
+      "tris": 140,
+      "euler": 2,
+      "genus": 0,
+      "watertight": true,
+      "consistent_winding": true,
+      "non_manifold_edges": 0,
+      "non_manifold_verts": 0,
+      "boundary_edges": 0,
+      "degenerate_faces": 0,
+      "nan_verts": 0,
+      "components": 1,
+      "signed_volume": 10013.395821630962,
+      "volume": 10013.395821630962,
+      "surface_area": 3743.470073205854,
+      "bbox_min": [
+        -18,
+        -14.999999999999998,
+        0
+      ],
+      "bbox_max": [
+        18,
+        14.999999999999998,
+        10
+      ],
+      "size": [
+        36,
+        29.999999999999996,
+        10
+      ],
+      "tags": {
+        "back": 2,
+        "bottom": 32,
+        "front": 2,
+        "left": 2,
+        "right": 2,
+        "side": 64,
+        "top": 36
+      }
+    }
+  },
+  "diff": "+pion (vol=1830.728); +socle (vol=10013.396)",
+  "warnings": [],
+  "text": "OK [59.17ms] parts=2 unit=mm\n- pion: V=128 F=252 WT=ok NM=0 B=0 g=0 vol=1830.728 bbox=[-9.00,-9.00,4.00]..[9.00,9.00,15.00] size=[18.00,18.00,11.00]\n  tags: bottom(94) side(128) top(30)\n- socle: V=72 F=140 WT=ok NM=0 B=0 g=0 vol=10013.396 bbox=[-18.00,-15.00,0.00]..[18.00,15.00,10.00] size=[36.00,30.00,10.00]\n  tags: back(2) bottom(32) front(2) left(2) right(2) side(64) top(36)\ndiff: +pion (vol=1830.728); +socle (vol=10013.396)",
+  "lint": {
+    "clean": true,
+    "contacts": [
+      {
+        "a": "pion",
+        "b": "socle",
+        "kind": "FlushContact",
+        "min_distance": 0
+      }
+    ],
+    "critique": null,
+    "findings": [],
+    "text": "OK lint: 0 findings\ncontacts: pion<->socle=CONTACT"
+  }
+}

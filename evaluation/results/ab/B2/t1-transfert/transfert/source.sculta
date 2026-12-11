@@ -1,0 +1,2 @@
+units("mm")
+plaque = box(48,32,5,z0=0) | cut(cylinder(3,7,at=(-13,-4,-1))) | cut(cylinder(3,7,at=(11,5,-1)))

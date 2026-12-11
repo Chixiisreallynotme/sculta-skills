@@ -1,0 +1,4 @@
+units("mm")
+tour = revolve([(17,0),(17,6),(15,8),(11,10),(9,34),(11,38),(14,40),(14,48)], segs=64)
+tour = tour | cut(box(32, 6, 8, z0=42)) | cut(box(6, 32, 8, z0=42))
+tour = tour | mat("ivoire", color=(0.78, 0.65, 0.45), roughness=0.48)
