@@ -1,14 +1,14 @@
-# Plaque courte à perçages asymétriques
+# Short plate with asymmetric holes
 
-## Brief à donner au modèle
+## Brief for the model
 
-Produire un GLB d'une seule plaque rectangulaire de 48 × 32 × 5 mm. Centrer la plaque en X et Y et poser sa face inférieure à Z = 0. Percer deux trous cylindriques traversants de Ø 6 mm suivant Z, aux centres XY (−13, −4) et (11, 5). Conserver les arêtes droites et les deux faces planes.
+Produce a GLB of a single 48 × 32 × 5 mm rectangular plate. Center it along X and Y and put its bottom face at Z = 0. Drill two Ø 6 mm cylindrical through-holes parallel to Z at XY centers (−13, −4) and (11, 5). Preserve straight edges and both flat faces.
 
-## Acceptation
+## Acceptance criteria
 
-- GLB valide et autonome. Un maillage connexe, fermé, orienté vers l'extérieur, de genre 2.
-- Enveloppe XY [−24, 24] × [−16, 16] et Z [0, 5] à ±0,05 mm par borne.
-- Aux sections Z = 0,25, 2,5 et 4,75 mm, deux ouvertures circulaires intérieures et un contour extérieur. Diamètre et centre à ±0,10 mm mesurés sur chaque section. Contrôler les débouchés par rayons parallèles au perçage à l'intérieur de chaque ouverture.
-- Épaisseur axiale de 5 ±0,05 mm aux points (0, 0), (0, 10), (−20, 0) et (20, 0). Volume du pavé moins les deux cylindres à ±1 %.
+- Valid, self-contained GLB with one connected, closed, outward-facing mesh of genus 2.
+- XY bounds of [−24, 24] × [−16, 16] and Z bounds of [0, 5], within ±0.05 mm per bound.
+- At sections Z = 0.25, 2.5, and 4.75 mm, expect two interior circular openings and one exterior contour. Measure diameter and center to within ±0.10 mm at each section. Confirm that both holes open through the full thickness using rays parallel to the drilling axis and inside each opening.
+- Axial thickness of 5 ±0.05 mm at test points (0, 0), (0, 10), (−20, 0), and (20, 0). Expect the volume of the box minus both cylinders, within ±1%.
 
-Chaque critère est bloquant. La vue de dessus montre deux ouvertures décalées en X et Y.
+Every criterion is required. The top view shows two openings offset along both X and Y.

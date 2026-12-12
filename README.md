@@ -2,7 +2,7 @@
 
 Codex agent skills for turning a brief into a **verified 3D model** with [Sculta](https://github.com/wrong-nebula/sculta). Build dimensioned parts, recognizable props, and multi-part assemblies. Reopen the exported GLB to check dimensions, topology, clearances, or the triangle budget.
 
-[Français](README.fr.md) · [Benchmarks](BENCHMARKS.md) · [Skill pack](skills/sculta-directeur/SKILL.md) · [Contributing](CONTRIBUTING.md)
+[Install in Codex](INSTALL.md) · [Benchmarks](BENCHMARKS.md) · [Skill pack](skills/sculta-director/SKILL.md) · [Contributing](CONTRIBUTING.md)
 
 ## Try it
 
@@ -23,16 +23,16 @@ The reference game prop has **128 triangles** and passes all **16 technical chec
 
 ## Use the skills in Codex
 
-Open the checkout in Codex. Copy all four folders from `skills/` into the repository's `.agents/skills/` directory, keeping them together so their relative references resolve. See the [PowerShell setup](README.fr.md#installation-locale-dans-codex) for a copy command that preserves existing installations. Invoke `$sculta-directeur` and give it a brief such as:
+Download the [Codex-ready archive](https://github.com/Chixiisreallynotme/sculta-skills/releases/latest), extract it, and open the extracted project folder in Codex. The archive includes the four skills in `.agents/skills/`. If you cloned the repository, use the [project-local setup](INSTALL.md#from-a-git-checkout). Run `npm ci --ignore-scripts` from the project root for the local Sculta CLI and validator. Invoke `$sculta-director` and give it a brief such as:
 
 > Make a 60 × 36 × 6 mm plate with two Ø8 mm through-holes at XY (−20, 0) and (20, 0). Export GLB and show how you verified both openings.
 
 | Workflow | Example |
 | --- | --- |
-| [Dimensioned part](skills/sculta-piece-cotee/SKILL.md) | [Plate with gaugeable through-holes](evaluation/briefs/plaque.md) |
+| [Dimensioned part](skills/sculta-dimensioned-part/SKILL.md) | [Plate with measurable through-holes](evaluation/briefs/plaque.md) |
 | [Silhouette](skills/sculta-silhouette/SKILL.md) | [Chess rook with four merlons](evaluation/briefs/tour.md) |
-| [Assembly](skills/sculta-assemblage/SKILL.md) | [Two offset mounting interfaces](evaluation/briefs/support-double.md) |
-| [Game prop](skills/sculta-directeur/references/asset-jeu.md) | [Save-point terminal](evaluation/briefs/borne-jeu.md) |
+| [Assembly](skills/sculta-assembly/SKILL.md) | [Two offset mounting interfaces](evaluation/briefs/support-double.md) |
+| [Game prop](skills/sculta-director/references/game-asset.md) | [Save-point terminal](evaluation/briefs/borne-jeu.md) |
 
 ## Benchmark results
 

@@ -1,23 +1,23 @@
 ---
 name: sculta-silhouette
-description: Modélise dans Sculta un objet monobloc reconnaissable et vérifie sa silhouette sous plusieurs angles.
+description: Model a recognizable single-piece object in Sculta and verify its silhouette from several angles.
 ---
 
 # Silhouette
 
-**Entrées.** Type d'objet, vues ou description, trois repères visuels distinctifs, proportions, taille et format. Si une référence impose une asymétrie dont l'orientation reste indéterminée, demande la vue manquante. Par défaut, utilise un matériau mat uniforme et un GLB.
+**Inputs.** Object type, reference views or description, three distinctive visual landmarks, proportions, size, and format. If the references show an asymmetry whose orientation is unclear, ask for the missing view. Default to a uniform matte material and GLB.
 
-1. Note les repères par vue. Pour un objet de révolution, transforme la vue de profil en liste `(rayon, z)` de bas en haut. Utilise `revolve` avec 64 segments et un rayon positif hors de l'axe. Garde des hauteurs égales uniquement pour les marches horizontales. Vérifie le rapport largeur/hauteur et les largeurs aux altitudes clés avant d'ajouter les détails.
-2. Ajoute les grandes découpes après le volume de base. Pour la tour, deux boîtes perpendiculaires dépassent le haut de la couronne et réalisent la croix. Mets leur base à `z0=42` pour que le fond des fentes soit à cette cote. `section(tour,41)` doit donner un contour et `section(tour,45)` quatre. Vérifie que le solide reste en une seule composante.
-3. Génère des vues de face, de dessus et en isométrie. Pour chaque repère, relève la mesure de la grille ci-dessous sur l'export ou dans les sections Sculta. Si la comparaison à une image est contractuelle et que les images sont illisibles pour toi, donne les mesures obtenues et marque le jugement visuel en attente.
+1. Record the landmarks for each view. For an object of revolution, turn the profile into a list of `(radius, z)` points from bottom to top. Use `revolve` with 64 segments and a positive radius away from the axis. Repeat heights only for horizontal steps. Check the width-to-height ratio and the widths at key heights before adding detail.
+2. Add large cuts after the base volume. For the chess rook, two perpendicular boxes extend beyond the crown and form the cross. Set their base to `z0=42` to put the slot floor at that height. `section(tour,41)` should yield one contour and `section(tour,45)` should yield four. Confirm that the solid remains one connected component.
+3. Render front, top, and isometric views. Measure each landmark from the export or Sculta sections. If the brief requires comparison to an image and the images cannot be inspected, report the measurements and mark the visual assessment as pending.
 
-| Vue | Repère de la tour | Mesure |
+| View | Rook landmark | Measurement |
 | --- | --- | --- |
-| Face | Pied large, fût étroit, couronne élargie | Diamètres du profil à Z = 3, 22 et 41 mm, attendus 34, 20 et 28 mm. |
-| Dessus | Quatre merlons, croix régulière | Quatre contours à Z = 45 mm, un par quadrant, fentes de 6 mm. |
-| Isométrie | Merlons distincts et couronne pleine dessous | Toits à Z = 48 mm, creux à Z = 42 mm et un contour à Z = 41 mm. |
+| Front | Wide base, narrow stem, flared crown | Profile diameters at Z = 3, 22, and 41 mm should be 34, 20, and 28 mm. |
+| Top | Four merlons and a regular cross | Four contours at Z = 45 mm, one per quadrant, with 6 mm slots. |
+| Isometric | Distinct merlons with a solid crown below | Tops at Z = 48 mm, slot floors at Z = 42 mm, and one contour at Z = 41 mm. |
 
-## Exemple exécutable
+## Runnable example
 
 [tour.sculta](examples/tour.sculta)
 
@@ -27,13 +27,13 @@ node evaluation/verify.mjs tour tour.glb
 npm run eval -- tour
 ```
 
-Le dernier appel rejoue le volume de base, l'export et les vues de face, de dessus et en isométrie dans un nouveau dossier.
+The last command reruns the base-volume checks and export, then renders front, top, and isometric views in a new directory.
 
-| Signal | Correction locale |
+| Signal | Local correction |
 | --- | --- |
-| Rapport socle/fût/couronne hors cible | Corrige seulement les rayons du profil aux altitudes concernées. |
-| Moins de quatre contours en haut | Prolonge les boîtes de coupe au-delà des bords de la couronne et du toit. Vérifie que la section se trouve au-dessus du fond des fentes. |
-| Plusieurs solides ou couronne séparée | Remonte le fond des coupes et recontrôle la section basse de la couronne. |
-| Silhouette arrondie trop facettée | Augmente le nombre de segments puis contrôle l'export. |
+| Base, stem, or crown proportions are off | Adjust only the profile radii at the affected heights. |
+| Fewer than four contours near the top | Extend the cutting boxes beyond the crown edges and top. Check that the section is above the slot floors. |
+| Multiple solids or a detached crown | Raise the cut floors and recheck the lower crown section. |
+| Rounded silhouette is too faceted | Increase the segment count and verify the export. |
 
-Deux reprises maximum par défaut. Pour l'analyse d'une référence complexe ou asymétrique, lis [Repères par vue](references/reperes.md).
+Default to two repair attempts. For a complex or asymmetric reference, see [Visual landmarks](references/visual-landmarks.md).

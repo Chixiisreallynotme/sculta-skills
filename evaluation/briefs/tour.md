@@ -1,14 +1,14 @@
-# Tour d'échecs
+# Chess rook
 
-## Brief à donner au modèle
+## Brief for the model
 
-Produire un GLB monobloc reconnaissable comme une tour d'échecs. Centrer l'axe en XY, sol à Z = 0. Hauteur 48 mm. Socle circulaire Ø 34 mm et haut de 6 mm avant l'épaulement. Fût légèrement conique, Ø 22 mm à Z = 10 et Ø 18 mm à Z = 34. Couronne Ø 28 mm de Z = 40 à 48, avec quatre merlons symétriques. Deux fentes perpendiculaires de 6 mm de large, centrées sur les axes X et Y, descendent de Z = 48 à 42 et s'ouvrent sur le pourtour. Pied plat et couronne pleine sous les fentes. Choisir une couleur uniforme.
+Produce a single-piece GLB recognizable as a chess rook. Center its axis in XY and put the ground plane at Z = 0. Overall height is 48 mm. The circular base is Ø 34 mm and 6 mm high before the shoulder. The stem tapers slightly from Ø 22 mm at Z = 10 to Ø 18 mm at Z = 34. The crown is Ø 28 mm from Z = 40 to 48 and has four symmetric merlons. Two perpendicular, 6 mm wide slots centered on the X and Y axes extend from Z = 48 down to 42 and open at the perimeter. The foot is flat and the crown is solid below the slots. Choose one uniform color.
 
-## Acceptation
+## Acceptance criteria
 
-- GLB valide et autonome. Un maillage connexe, fermé, orienté vers l'extérieur, de genre 0.
-- Sol et sommet à ±0,10 mm. Socle Ø 34 à Z = 3, fût Ø 22 à Z = 10, Ø 20 à Z = 22, Ø 18 à Z = 34, couronne Ø 28 à Z = 41. Tolérance de diamètre ±0,30 mm et centrage à ±0,15 mm. Une seule section pleine à chaque altitude.
-- Section Z = 45 avec quatre îlots, un dans chaque quadrant. Bords de fente à ±3 mm sur X et Y à ±0,20 mm. Aux intersections de la croix, le toit est à Z = 42 ±0,15 mm. Au centre de chaque merlon, le toit est à Z = 48 ±0,15 mm.
-- Aperçus de face, de dessus et en isométrie. Correspondance observable sans vision si le socle est plus large que la couronne, la couronne plus large que le fût et la croix sépare exactement quatre merlons. Les mesures précédentes évaluent ces trois points.
+- Valid, self-contained GLB with one connected, closed, outward-facing mesh of genus 0.
+- Ground and top heights within ±0.10 mm. Base Ø 34 at Z = 3, stem Ø 22 at Z = 10, Ø 20 at Z = 22 and Ø 18 at Z = 34, and crown Ø 28 at Z = 41. Diameter tolerance is ±0.30 mm and centering tolerance is ±0.15 mm. One solid section at each height.
+- The Z = 45 section has four islands, one in each quadrant. Slot edges are at ±3 mm on X and Y, within ±0.20 mm. At the intersection of the slots, the top surface is at Z = 42 ±0.15 mm. At the center of each merlon, it is at Z = 48 ±0.15 mm.
+- Front, top, and isometric previews. The shape can also be verified numerically. The base is wider than the crown, the crown is wider than the stem, and the slots divide the crown into exactly four merlons. The measurements above check all three points.
 
-Chaque critère est bloquant. Le choix de couleur est libre.
+Every criterion is required. The choice of color is open.

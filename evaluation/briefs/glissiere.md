@@ -1,17 +1,17 @@
-# Glissière ouverte avec butée amovible
+# Open slide with removable stop
 
-## Brief à donner au modèle
+## Brief for the model
 
-Livre un GLB statique contenant exactement trois pièces sélectionnables nommées `rail`, `curseur` et `butee`. Toutes les coordonnées sont en millimètres, Z vers le haut. Les arêtes restent droites et les trois pièces ont des couleurs unies, opaques et distinctes.
+Deliver a static GLB with exactly three selectable parts named `rail`, `curseur`, and `butee`. All coordinates are in millimeters, with Z up. Preserve straight edges and give the three parts distinct, solid, opaque colors.
 
-- **Rail.** Le brut est un pavé X [−30, 30], Y [−15, 15], Z [0, 10]. Une rainure rectangulaire ouverte en haut et débouchante aux deux bouts X occupe Y [−8, 6]. Son plancher est à Z = 4. Dans ce plancher, un logement borgne rectangulaire occupe X [11,5, 20,5] et Y [−5, 3]. Son fond est à Z = 2.
-- **Curseur.** Pavé X [−18, 12], Y [−7,4, 5,6], Z [4, 9]. Il repose sur le plancher dans la position montrée et conserve des jeux Y de 0,6 mm au côté négatif et 0,4 mm au côté positif.
-- **Butée.** Pavé X [12, 20], Y [−4,75, 2,75], Z [2, 8]. Elle repose au fond du logement avec 0,5 mm de jeu sur chaque face X et 0,25 mm sur chaque face Y. La face X = 12 de la butée rencontre la face X = 12 du curseur. Les trois appuis prévus sont rail–curseur (Z = 4), rail–butée (Z = 2), curseur–butée (X = 12).
+- **Rail.** Start with a box spanning X [−30, 30], Y [−15, 15], and Z [0, 10]. A rectangular channel opens at the top and at both X ends. It spans Y [−8, 6], with the floor at Z = 4. Cut a blind rectangular pocket in the floor spanning X [11.5, 20.5] and Y [−5, 3]. Its bottom is at Z = 2.
+- **Slider.** A box spanning X [−18, 12], Y [−7.4, 5.6], and Z [4, 9]. It rests on the channel floor in the illustrated position. Its Y clearances are 0.6 mm at the negative side and 0.4 mm at the positive side.
+- **Stop.** A box spanning X [12, 20], Y [−4.75, 2.75], and Z [2, 8]. It rests on the pocket bottom with 0.5 mm clearance at each X face and 0.25 mm at each Y face. The stop's X = 12 face meets the slider's X = 12 face. The three intended contacts are rail–slider at Z = 4, rail–stop at Z = 2, and slider–stop at X = 12.
 
-## Acceptation
+## Acceptance criteria
 
-- GLB valide et autonome. Exactement les trois nœuds convenus. Chaque maillage est connexe, fermé, de genre 0 et orienté vers l'extérieur.
-- Bornes, plans de face et volumes mesurés dans le fichier. Tolérance de ±0,05 mm sur les bornes, les parois, les fonds et les appuis. Volumes nominaux de 12 816, 1 950 et 360 mm³ respectivement, à ±0,5 %.
-- Rainure ouverte des deux côtés X. Le fond est à Z = 4 et les parois à Y = −8 et 6. Le logement borgne est plein sous Z = 2, ses quatre faces latérales correspondent aux cotes. Vérifier les profils aux sections et par des rayons.
-- À plusieurs points intérieurs, mesurer les jeux de 0,60 et 0,40 mm du curseur, de 0,50 et 0,25 mm de la butée, à ±0,05 mm. Contrôler les trois paires d'appui, sans pénétration mesurable au-delà de 0,05 mm. Examiner le graphe Sculta et confirmer les contacts sur le fichier.
-- Couleurs opaques distinctes, vues de face, de dessus et isométrique. Tous les contrôles du banc sont bloquants. Cette pose statique ne demande pas de simulation de mouvement.
+- Valid, self-contained GLB with exactly the three specified nodes. Each mesh is connected, closed, outward-facing, and genus 0.
+- Measure bounds, face planes, and volumes from the file. The tolerance on bounds, walls, bottoms, and seating planes is ±0.05 mm. Nominal volumes are 12,816, 1,950, and 360 mm³ respectively, within ±0.5%.
+- The channel opens at both X ends. Its floor is Z = 4 and its walls are Y = −8 and 6. The blind pocket is solid below Z = 2, and its four side faces match the dimensions. Verify the profiles using sections and rays.
+- At several interior points, measure slider clearances of 0.60 and 0.40 mm, and stop clearances of 0.50 and 0.25 mm, within ±0.05 mm. Check all three contact pairs for measured interpenetration beyond 0.05 mm. Inspect Sculta's contact graph and confirm the contacts in the file.
+- Distinct opaque colors and front, top, and isometric views. All checks are required. The static position does not require motion simulation.

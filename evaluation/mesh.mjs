@@ -14,14 +14,14 @@ const cross = (a, b) => [
 export async function readGlb(bytes) {
   const validation = await validator.validateBytes(bytes, {
     format: 'glb',
-    externalResourceFunction: () => Promise.reject(new Error('GLB externe')),
+    externalResourceFunction: () => Promise.reject(new Error('External GLB resource')),
     severityOverrides: { ACCESSOR_INDEX_TRIANGLE_DEGENERATE: 0 },
   });
   if (validation.issues.numErrors) return { validation, meshes: [] };
   const root = (await new NodeIO().readBinary(bytes)).getRoot();
   const scene = root.getDefaultScene();
   if (!scene || root.listScenes().length !== 1 || root.listAnimations().length) {
-    throw new Error('Une seule scène statique est attendue');
+    throw new Error('Expected a single static scene');
   }
   const meshes = [];
   for (const child of scene.listChildren()) {
@@ -37,7 +37,7 @@ export async function readGlb(bytes) {
         const count = indices ? indices.getCount() : position?.getCount();
         if (!position || !count || count % 3 || primitive.getMode() !== 4
             || node.getSkin() || primitive.listTargets().length) {
-          throw new Error('Maillage statique triangulé requis');
+          throw new Error('A static triangle mesh is required');
         }
         const material = primitive.getMaterial();
         colors.push(material?.getAlphaMode() === 'BLEND' || material?.getBaseColorTexture()
@@ -49,7 +49,7 @@ export async function readGlb(bytes) {
             const [x, y, z] = position.getElement(index, []);
             const world = [0, 1, 2].map((j) =>
               x * matrix[j] + y * matrix[j + 4] + z * matrix[j + 8] + matrix[j + 12]);
-            // GLB en mètres Y-up, brief en millimètres Z-up.
+            // GLB uses metres and Y-up. The brief uses millimetres and Z-up.
             transformed[index] = [world[0] * 1000, -world[2] * 1000, world[1] * 1000];
           }
           if (i % 3 === 0) triangles.push([]);
@@ -125,7 +125,7 @@ export function topology(triangles) {
 }
 
 export function section(triangles, z) {
-  // Décale les sections exactement confondues avec un sommet à la précision du test.
+  // Offset slices that coincide with a vertex within the test tolerance.
   const height = triangles.some((triangle) => triangle.some((p) => Math.abs(p[2] - z) < epsilon))
     ? z + 0.002 : z;
   const neighbors = new Map();
@@ -149,7 +149,7 @@ export function section(triangles, z) {
     }
   }
   if ([...neighbors.values()].some((edges) => edges.size !== 2)) {
-    throw new Error(`Contours ouverts ou ramifiés en Z=${z}`);
+    throw new Error(`Open or branching contours at Z=${z}`);
   }
   const loops = [];
   const remaining = new Set(positions.keys());

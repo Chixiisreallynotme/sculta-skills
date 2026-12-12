@@ -1,14 +1,14 @@
-# Plaque de fixation percée
+# Drilled mounting plate
 
-## Brief à donner au modèle
+## Brief for the model
 
-Produire un GLB d'une seule plaque rectangulaire de 60 × 36 × 6 mm. Centrer la plaque en X et Y et poser sa face inférieure à Z = 0. Percer deux trous cylindriques traversants de Ø 8 mm suivant Z, aux centres XY (−20, 0) et (20, 0). Conserver les arêtes droites et les deux faces planes.
+Produce a GLB of a single 60 × 36 × 6 mm rectangular plate. Center it along X and Y and put its bottom face at Z = 0. Drill two Ø 8 mm cylindrical through-holes parallel to Z at XY centers (−20, 0) and (20, 0). Preserve straight edges and both flat faces.
 
-## Acceptation
+## Acceptance criteria
 
-- GLB valide et autonome. Un maillage connexe, fermé, orienté vers l'extérieur, de genre 2.
-- Enveloppe XY [−30, 30] × [−18, 18] et Z [0, 6] à ±0,05 mm par borne.
-- Aux sections Z = 0,25, 3 et 5,75 mm, deux ouvertures circulaires intérieures et un contour extérieur. Diamètre et centre à ±0,10 mm mesurés sur chaque section. Contrôler aussi les deux débouchés par des rayons parallèles au perçage à l'intérieur de chaque ouverture.
-- Épaisseur axiale de 6 ±0,05 mm aux points témoins (0, 0), (0, 10), (−26, 0) et (26, 0). Hors des deux trous, attendre le volume du pavé moins les deux cylindres à ±1 %.
+- Valid, self-contained GLB with one connected, closed, outward-facing mesh of genus 2.
+- XY bounds of [−30, 30] × [−18, 18] and Z bounds of [0, 6], within ±0.05 mm per bound.
+- At sections Z = 0.25, 3, and 5.75 mm, expect two interior circular openings and one exterior contour. Measure diameter and center to within ±0.10 mm at each section. Confirm that both holes open through the full thickness using rays parallel to the drilling axis and inside each opening.
+- Axial thickness of 6 ±0.05 mm at test points (0, 0), (0, 10), (−26, 0), and (26, 0). Expect the volume of the box minus both cylinders, within ±1%.
 
-Chaque critère est bloquant. La vue de dessus montre deux ouvertures symétriques et la vue de côté confirme l'épaisseur uniforme.
+Every criterion is required. The top view shows two symmetric openings and the side view confirms uniform thickness.

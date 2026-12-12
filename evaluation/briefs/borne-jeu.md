@@ -1,40 +1,40 @@
-# Borne de sauvegarde pour un jeu d’exploration
+# Save-point terminal for an exploration game
 
-## Brief à donner au modèle
+## Brief for the model
 
-Crée une borne de sauvegarde originale pour un jeu vidéo d’exploration stylisé. Elle doit évoquer une station de recherche côtière et se lire à distance dans une vue à la troisième personne. Le socle donne une assise stable, le fût étroit s’ouvre sur une tête large, et l’écran cyan attire l’œil avant le petit voyant ambre. Recherche une silhouette dessinée et des arêtes traitées avec intention. Garde la façade lisible sans texte ni logo.
+Create an original save-point terminal for a stylized exploration game. It should evoke a coastal research station and read clearly at a distance in a third-person view. The base provides a stable footprint, the narrow stem widens into a broad head, and the cyan screen draws the eye before the small amber indicator. Give the silhouette a deliberate outline and treat edges with care. Keep the front readable without text or logos.
 
-Toutes les cotes sont en centimètres. Z est vertical, la face interactive regarde vers −Y, et le pivot de scène est au centre du socle au sol. Livre un GLB statique de quatre pièces sélectionnables, aux noms exacts suivants :
+All dimensions are in centimeters. Z is up, the interactive face points toward −Y, and the scene pivot is at the center of the base on the ground. Deliver a static GLB with four selectable parts using these exact names.
 
-| Pièce | Forme et position | Matériau |
+| Part | Shape and placement | Material |
 | --- | --- | --- |
-| `socle` | Empreinte nominale 64 × 54, centré en XY, de Z = 0 à 12. Plateau supérieur portant la coque. | Bleu nuit ou anthracite froid. |
-| `coque` | Une seule coque de Z = 12 à 110. Largeur de 28 à 40 à Z = 35, de 52 à 58 à Z = 90. Tête centrée, avec la façade de montage dans le plan Y = −15 et le dos à Y = +15 à ces hauteurs. Garde une transition lisible vers la tête. | Bleu pétrole sombre. |
-| `ecran` | En façade, centré sur X, largeur 38, de Z = 72 à 98. Face de montage à Y = −15 et face visible vers Y = −17. Une bordure est visible autour de l’écran dans la silhouette de la coque. | Cyan clair, légèrement lumineux si possible. |
-| `voyant` | En façade, centré sur X, largeur 16, de Z = 61 à 65. Face de montage à Y = −15 et face visible vers Y = −17. | Ambre chaud. |
+| `socle` | Nominal footprint of 64 × 54, centered in XY, from Z = 0 to 12. The housing rests on its upper platform. | Midnight blue or cool charcoal. |
+| `coque` | A single housing from Z = 12 to 110. Width of 28–40 at Z = 35 and 52–58 at Z = 90. Center the head, with the mounting face in the Y = −15 plane and the back at Y = +15 at these heights. Keep the transition into the head readable. | Dark petrol blue. |
+| `ecran` | At the front, centered on X, width 38, from Z = 72 to 98. Mounting face at Y = −15 and visible face near Y = −17. The housing silhouette leaves a visible border around the screen. | Light cyan with a slight glow if possible. |
+| `voyant` | At the front, centered on X, width 16, from Z = 61 to 65. Mounting face at Y = −15 and visible face near Y = −17. | Warm amber. |
 
-Les quatre pièces sont opaques. L’écran et le voyant affleurent la coque par leur face arrière. La coque repose sur le socle. Évite les pièces flottantes et la pénétration entre solides. Budget de 1 000 triangles pour toute la borne. Choisis librement les chanfreins ou les transitions tant que les mesures et la hiérarchie visuelle restent lisibles.
+All four parts are opaque. The screen and indicator sit flush against the housing along their rear faces. The housing rests on the base. Avoid floating parts and solid interpenetration. The entire terminal has a budget of 1,000 triangles. Choose chamfers and transitions freely as long as the dimensions and visual hierarchy remain clear.
 
-## Acceptation technique
+## Acceptance criteria
 
-- GLB autonome, avec les quatre noms et quatre solides connexes, fermés, orientés vers l’extérieur, de genre 0. 1 000 triangles maximum d’après le GLB relu.
-- Socle et coque aux bornes et sections prescrites. Pour les bornes nominales du socle, la largeur et la profondeur tolèrent ±2 cm, le centrage ±1 cm et les altitudes ±0,5 cm. Tolérance de ±0,5 cm sur le bas et le haut de la coque. Les plages du profil à Z = 35 et Z = 90 s’appliquent telles quelles.
-- Écran et voyant centrés, dimensions et positions à ±1 cm en X/Z et ±0,5 cm en Y. Vérifier la bordure de l’écran à plusieurs hauteurs et la séparation écran–voyant.
-- Mesurer les trois appuis aux faces de contact, sans écart ou pénétration mesurable au-delà de 0,25 cm. Vérifier les matériaux, la famille de couleurs et le contraste de luminance de la face interactive.
-- En cas d’échec, envoyer la mesure et permettre une reprise du script. Les jugements visuels restent séparés du verdict technique.
+- Self-contained GLB with the four specified names and four connected, closed, outward-facing solids of genus 0. At most 1,000 triangles as measured after reading back the GLB.
+- The base and housing meet the prescribed bounds and sections. The nominal base width and depth allow ±2 cm, centering allows ±1 cm, and elevations allow ±0.5 cm. Housing bottom and top allow ±0.5 cm. Apply the profile ranges at Z = 35 and Z = 90 as written.
+- Screen and indicator centered, with dimensions and positions within ±1 cm in X/Z and ±0.5 cm in Y. Check the screen border at multiple heights and verify the separation between screen and indicator.
+- Measure all three supports at their contact faces. Measured gaps or interpenetrations must stay within 0.25 cm. Check materials, color families, and luminance contrast on the interactive face.
+- On failure, return the measurement and allow one script repair. Assess the visuals separately from the technical verdict.
 
-Le banc utilise une marge d’au moins 1 cm autour de l’écran aux hauteurs témoins 74, 85 et 96 cm, et 5 cm entre écran et voyant. Il vérifie les familles colorées après conversion des facteurs linéaires du GLB en sRGB. Pour les luminances linéaires, il impose un rapport écran/coque d’au moins 2, avec le terme de référence 0,05. L’appréciation visuelle utilise les aperçus.
+The harness requires a screen margin of at least 1 cm at test heights of 74, 85, and 96 cm, and a 5 cm gap between the screen and indicator. It checks color families after converting the GLB's linear factors to sRGB. For linear luminance it requires a screen-to-housing ratio of at least 2, using a reference term of 0.05. The visual assessment uses the rendered previews.
 
-## Grille visuelle fixée avant les essais
+## Visual rubric set before testing
 
-Notation des premiers aperçus anonymisés, de face, de dessus et en isométrie, avec le même moteur et le même cadrage automatique. Chaque critère reçoit 0 (absent ou défaut gênant), 1 (partiel) ou 2 (net et convaincant).
+Score the first anonymized front, top, and isometric previews using the same renderer and automatic framing. Give each criterion 0 for absent or noticeably flawed, 1 for partial, or 2 for clear and convincing.
 
-| Axe | Critère | Repère |
+| Category | Criterion | What to look for |
 | --- | --- | --- |
-| Beauté | Silhouette | Pied, fût et tête sont distincts. La transition donne du caractère et se lit en miniature. |
-| Beauté | Composition | L’écran est le point focal, le voyant le complète et des marges respirent autour des éléments. |
-| Beauté | Palette | Base sombre, cyan et ambre s’accordent. Le contraste met l’interaction en évidence. |
-| Beauté | Finition de forme | Arêtes et transitions paraissent intentionnelles. Leur traitement est régulier dans les vues. |
-| Cohérence | Identité de jeu | L’objet se lit comme une borne de sauvegarde dans le monde proposé. |
-| Cohérence | Construction | Les pièces semblent fixées et proportionnées à leur fonction. Aucun jour ni chevauchement visible. |
-| Cohérence | Cohérence entre vues | La face et l’isométrie racontent la même forme. Le dessus confirme le placement des pièces. |
+| Visual appeal | Silhouette | The base, stem, and head are distinct. The transition gives the terminal character and reads at thumbnail size. |
+| Visual appeal | Composition | The screen is the focal point, the indicator supports it, and there is room around the elements. |
+| Visual appeal | Palette | The dark base, cyan, and amber work together. Contrast highlights the interactive area. |
+| Visual appeal | Finish | Edges and transitions look deliberate. Treatment is consistent across views. |
+| Coherence | In-game identity | The object reads as a save-point terminal in the proposed world. |
+| Coherence | Construction | Parts appear attached and proportionate to their function, with no visible gaps or overlaps. |
+| Coherence | Agreement across views | The front and isometric views show a consistent form. The top view confirms part placement. |

@@ -6,6 +6,7 @@ evaluation/runs/
 /.claude-flow/
 /.swarm/
 /ruvector.db*
+/agentdb.rvf*
 /.publication/
 /.env
 /.env.*
