@@ -1,22 +1,38 @@
-# Install Sculta Skills in Codex
+# Install Sculta Skills
 
-## From a release archive
+The four folders under `skills/` follow the [Agent Skills format](https://agentskills.io/specification). Each agent determines how skills are discovered and invoked. Keep the four folders together so their relative references resolve.
 
-1. Download `sculta-skills-codex-v0.1.0.zip` from the [GitHub release](https://github.com/Chixiisreallynotme/sculta-skills/releases/tag/v0.1.0).
-2. Extract it and open the extracted project root in Codex. It contains `package.json` and `.agents/skills/` with all four skills.
-3. If you have Node.js 24 and npm, run `npm ci --ignore-scripts` from the project root to install the pinned Sculta CLI and GLB validator locally.
-4. Invoke `$sculta-director` in Codex. To test the CLI without a model, run `npm run eval -- plaque` from the same directory.
+Clone this repository, then run `npm ci --ignore-scripts` at its root with Node.js 24. This installs the pinned Sculta CLI and GLB validator locally. Open this repository as the agent's working directory when following the included examples and benchmark commands.
 
-## From a Git checkout
+## Project-local installation
 
-From the repository root, copy all four skills together. Their relative links resolve between the folders. The following commands preserve existing skill copies.
+Copy all four skill folders to the location supported by your client:
 
-**PowerShell**
+| Client | Project skill directory | Documentation |
+| --- | --- | --- |
+| Codex | `.agents/skills/` | [Codex skills](https://developers.openai.com/codex/skills/) |
+| Claude Code | `.claude/skills/` | [Claude Code skills](https://code.claude.com/docs/en/skills) |
+| GitHub Copilot in VS Code | `.github/skills/` | [VS Code Agent Skills](https://code.visualstudio.com/docs/copilot/customization/agent-skills) |
+
+From the repository root, replace `TARGET` with the appropriate directory.
+
+```sh
+TARGET=.agents/skills
+mkdir -p "$TARGET"
+for skill in skills/sculta-*; do
+  target="$TARGET/${skill##*/}"
+  if [ ! -e "$target" ]; then cp -R "$skill" "$target"; fi
+done
+npm ci --ignore-scripts
+```
+
+In PowerShell:
 
 ```powershell
-New-Item -ItemType Directory -Force .agents/skills | Out-Null
+$targetRoot = '.agents/skills'
+New-Item -ItemType Directory -Force $targetRoot | Out-Null
 foreach ($skill in (Get-ChildItem -LiteralPath skills -Directory)) {
-    $target = Join-Path '.agents/skills' $skill.Name
+    $target = Join-Path $targetRoot $skill.Name
     if (-not (Test-Path -LiteralPath $target)) {
         Copy-Item -LiteralPath $skill.FullName -Destination $target -Recurse
     }
@@ -24,17 +40,10 @@ foreach ($skill in (Get-ChildItem -LiteralPath skills -Directory)) {
 npm ci --ignore-scripts
 ```
 
-**macOS or Linux**
+Ask your agent to use `sculta-director`. Some clients need a restart or a new session to discover newly copied skills. Compare existing skill copies before replacing local customizations.
 
-```sh
-mkdir -p .agents/skills
-for skill in skills/sculta-*; do
-  target=".agents/skills/${skill##*/}"
-  if [ ! -e "$target" ]; then
-    cp -R "$skill" "$target"
-  fi
-done
-npm ci --ignore-scripts
-```
+## Other agents and direct use
 
-Open the repository root in Codex and invoke `$sculta-director`. The available skill names are `sculta-director`, `sculta-dimensioned-part`, `sculta-silhouette`, and `sculta-assembly`. If Codex does not list newly copied skills, reopen the project. Compare old and new copies before replacing locally customized files. [How Codex discovers local skills](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
+An agent with file-reading and shell access can read `skills/sculta-director/SKILL.md`, follow its linked workflows, and use the local Sculta CLI. If Sculta MCP is configured, the agent can use it for modeling. Run `npm run eval -- plaque` from the repository root to verify the local CLI and GLB workflow. The benchmark harness in `evaluation/` remains in this repository; copying skill folders alone does not install it.
+
+The skill files follow an open format. Actual tool access, discovery, and invocation depend on the client. The benchmark results were obtained with GPT‑6‑Luna and do not establish equal performance across other agents.

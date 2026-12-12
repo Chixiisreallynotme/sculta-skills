@@ -1,7 +1,7 @@
 {
   "name": "sculta-skills",
   "version": "0.1.0",
-  "description": "Codex agent skills for verified 3D modeling with Sculta, GLB validation, and reproducible benchmarks.",
+  "description": "Portable agent skills for verified 3D modeling with Sculta, GLB validation, and reproducible benchmarks.",
   "private": true,
   "license": "MIT",
   "keywords": ["sculta", "codex", "agent-skills", "3d-modeling", "gltf", "benchmarks"],

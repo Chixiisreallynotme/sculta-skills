@@ -1,12 +1,12 @@
 # Sculta Skills
 
-Codex agent skills for turning a brief into a **verified 3D model** with [Sculta](https://github.com/wrong-nebula/sculta). Build dimensioned parts, recognizable props, and multi-part assemblies. Reopen the exported GLB to check dimensions, topology, clearances, or the triangle budget.
+Agent Skills for turning a brief into a **verified 3D model** with [Sculta](https://github.com/wrong-nebula/sculta). Build dimensioned parts, recognizable props, and multi-part assemblies. Reopen the exported GLB to check dimensions, topology, clearances, or the triangle budget.
 
-[Install in Codex](INSTALL.md) · [Benchmarks](BENCHMARKS.md) · [Skill pack](skills/sculta-director/SKILL.md) · [Contributing](CONTRIBUTING.md)
+[Installation](INSTALL.md) · [Benchmarks](BENCHMARKS.md) · [Skill pack](skills/sculta-director/SKILL.md) · [Contributing](CONTRIBUTING.md)
 
 ## Try it
 
-Use Node.js 24 and npm. The example runs without Codex or a model API key.
+Use Node.js 24 and npm. The example runs without an agent or a model API key.
 
 ```sh
 git clone https://github.com/Chixiisreallynotme/sculta-skills.git
@@ -21,9 +21,9 @@ The command models and exports a perforated plate, then checks the GLB with the 
 
 The reference game prop has **128 triangles** and passes all **16 technical checks** in its brief. [Download the GLB](evaluation/results/luna-borne-jeu/reference/borne-jeu/model.glb) · [Read the measurements](evaluation/results/luna-borne-jeu/reference/borne-jeu/result.json)
 
-## Use the skills in Codex
+## Use the skills with your agent
 
-Download the [Codex-ready archive](https://github.com/Chixiisreallynotme/sculta-skills/releases/latest), extract it, and open the extracted project folder in Codex. The archive includes the four skills in `.agents/skills/`. If you cloned the repository, use the [project-local setup](INSTALL.md#from-a-git-checkout). Run `npm ci --ignore-scripts` from the project root for the local Sculta CLI and validator. Invoke `$sculta-director` and give it a brief such as:
+Clone the repository and run `npm ci --ignore-scripts`. Install all four folders in `skills/` together in your agent's skill directory, preserving their sibling layout. The [installation guide](INSTALL.md) covers compatible clients and direct use with any agent that can read files and run Sculta. Ask the agent to read `sculta-director/SKILL.md` and give it a brief such as:
 
 > Make a 60 × 36 × 6 mm plate with two Ø8 mm through-holes at XY (−20, 0) and (20, 0). Export GLB and show how you verified both openings.
 

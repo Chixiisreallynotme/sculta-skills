@@ -2,7 +2,7 @@
 
 ## Listing
 
-Keep the description focused on the combination people can verify in this repository: Codex agent skills, Sculta 3D modeling, GLB validation, and reproducible benchmarks. Use relevant topics: `sculta`, `codex`, `agent-skills`, `3d-modeling`, `gltf`, `mesh-validation`, `game-assets`, and `benchmarks`. GitHub uses repository metadata for search and supports searching README content explicitly. [Repository search](https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories) · [Repository topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
+Keep the description focused on the combination people can verify in this repository: portable agent skills, Sculta 3D modeling, GLB validation, and reproducible benchmarks. Use relevant topics such as `sculta`, `agent-skills`, `3d-modeling`, `gltf`, `mesh-validation`, `game-assets`, and `benchmarks`. GitHub uses repository metadata for search and supports searching README content explicitly. [Repository search](https://docs.github.com/en/search-github/searching-on-github/searching-for-repositories) · [Repository topics](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics)
 
 ## Signals to review
 
